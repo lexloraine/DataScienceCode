@@ -1,0 +1,2 @@
+# Eine .gitignore-Datei sagt Git (einem Tool zur Versionsverwaltung von Code), welche Dateien oder Ordner in einem Projekt ignoriert werden sollen.
+# *.Dateiname
